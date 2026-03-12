@@ -1,0 +1,27 @@
+# === CREDENCIALES Y DATOS SENSIBLES ===
+.env
+credentials.json
+token.json
+
+# === ENTORNO VIRTUAL ===
+.venv/
+venv/
+env/
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# === SISTEMA OPERATIVO ===
+.DS_Store
+Thumbs.db
+
+# === IDEs ===
+.idea/
+.vscode/
+*.iml
